@@ -1,5 +1,5 @@
-#ifndef ENTITY_VISUAL_H
-#define ENTITY_VISUAL_H
+#ifndef ENTITY_VISUAL_HPP
+#define ENTITY_VISUAL_HPP
 
 #include <ed_gui_server_interfaces/msg/entity_mesh_and_volumes.hpp>
 #include <ed_gui_server_interfaces/msg/polygon.hpp>
@@ -58,4 +58,4 @@ private:
 
 } // namespace ed_rviz_plugins
 
-#endif // ENTITY_VISUAL_H
+#endif // ENTITY_VISUAL_HPP

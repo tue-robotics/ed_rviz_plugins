@@ -1,4 +1,4 @@
-#include "mesh_utils.h"
+#include "mesh_utils.hpp"
 
 #include <OgrePrerequisites.h>
 

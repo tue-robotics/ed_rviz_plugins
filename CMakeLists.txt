@@ -44,7 +44,7 @@ target_link_libraries(${PROJECT_NAME}_utils PUBLIC rviz_ogre_vendor::OgreMain)
 
 # Generated moc code is kept out of compile_commands.json, so clang-tidy only checks our own sources
 set(CMAKE_EXPORT_COMPILE_COMMANDS OFF)
-qt5_wrap_cpp(${PROJECT_NAME}_MOC_SOURCES src/displays/world_model_display.h)
+qt5_wrap_cpp(${PROJECT_NAME}_MOC_SOURCES src/displays/world_model_display.hpp)
 add_library(${PROJECT_NAME}_moc OBJECT ${${PROJECT_NAME}_MOC_SOURCES})
 set_target_properties(${PROJECT_NAME}_moc PROPERTIES POSITION_INDEPENDENT_CODE ON)
 target_link_libraries(${PROJECT_NAME}_moc PRIVATE ${${PROJECT_NAME}_DEPENDENCIES})

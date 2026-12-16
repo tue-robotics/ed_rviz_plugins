@@ -1,5 +1,5 @@
-#ifndef MESH_UTILS_H
-#define MESH_UTILS_H
+#ifndef MESH_UTILS_HPP
+#define MESH_UTILS_HPP
 
 #include <OgreVector.h>
 
@@ -19,4 +19,4 @@ Ogre::Vector3 triangleNormal(const Ogre::Vector3& v1, const Ogre::Vector3& v2, c
 
 } // namespace ed_rviz_plugins
 
-#endif // MESH_UTILS_H
+#endif // MESH_UTILS_HPP

@@ -1,4 +1,4 @@
-#include "visuals/mesh_utils.h"
+#include "visuals/mesh_utils.hpp"
 
 #include <OgreVector.h>
 
