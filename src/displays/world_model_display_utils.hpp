@@ -1,5 +1,5 @@
-#ifndef WORLD_MODEL_DISPLAY_UTILS_H
-#define WORLD_MODEL_DISPLAY_UTILS_H
+#ifndef WORLD_MODEL_DISPLAY_UTILS_HPP
+#define WORLD_MODEL_DISPLAY_UTILS_HPP
 
 #include <regex>
 #include <string>
@@ -27,4 +27,4 @@ std::vector<std::regex> stringsToRegexes(const std::string& str_to_split, char d
 
 } // namespace ed_rviz_plugins
 
-#endif // WORLD_MODEL_DISPLAY_UTILS_H
+#endif // WORLD_MODEL_DISPLAY_UTILS_HPP

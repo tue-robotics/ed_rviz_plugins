@@ -1,5 +1,5 @@
-#ifndef WORLD_MODEL_DISPLAY_H
-#define WORLD_MODEL_DISPLAY_H
+#ifndef WORLD_MODEL_DISPLAY_HPP
+#define WORLD_MODEL_DISPLAY_HPP
 
 #ifndef Q_MOC_RUN
 #include <ed_gui_server_interfaces/msg/entity_infos.hpp>
@@ -82,4 +82,4 @@ private:
 
 } // namespace ed_rviz_plugins
 
-#endif // WORLD_MODEL_DISPLAY_H
+#endif // WORLD_MODEL_DISPLAY_HPP

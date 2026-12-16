@@ -1,4 +1,4 @@
-#include "world_model_display_utils.h"
+#include "world_model_display_utils.hpp"
 
 #include <algorithm>
 #include <cstdint>

@@ -1,7 +1,7 @@
-#include "world_model_display.h"
+#include "world_model_display.hpp"
 
-#include "../visuals/entity_visual.h"
-#include "world_model_display_utils.h"
+#include "../visuals/entity_visual.hpp"
+#include "world_model_display_utils.hpp"
 
 #include <ed_gui_server_interfaces/msg/entity_infos.hpp>
 #include <ed_gui_server_interfaces/srv/query_meshes.hpp>

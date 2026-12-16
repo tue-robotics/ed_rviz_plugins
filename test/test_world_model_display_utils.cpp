@@ -1,4 +1,4 @@
-#include "displays/world_model_display_utils.h"
+#include "displays/world_model_display_utils.hpp"
 
 #include <gtest/gtest.h>
 

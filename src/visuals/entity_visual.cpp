@@ -1,5 +1,5 @@
-#include "entity_visual.h"
-#include "mesh_utils.h"
+#include "entity_visual.hpp"
+#include "mesh_utils.hpp"
 
 #include <ed_gui_server_interfaces/msg/entity_mesh_and_volumes.hpp>
 #include <ed_gui_server_interfaces/msg/polygon.hpp>
